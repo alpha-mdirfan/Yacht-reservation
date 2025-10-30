@@ -1,0 +1,18 @@
+
+{
+  "hug-live-more": {
+    "hero": "https://picsum.photos/seed/hug-hero/1800/1200",
+    "gallery": [
+      "https://picsum.photos/seed/hug-1/800/600",
+      "https://picsum.photos/seed/hug-2/800/600",
+      "https://picsum.photos/seed/hug-3/800/600"
+    ]
+  },
+  "home": {
+    "hero": "https://picsum.photos/seed/main-hero/1800/1200",
+    "about": "https://picsum.photos/seed/about-us/800/1000"
+  },
+  "about": {
+    "hero": "https://picsum.photos/seed/kig-about/1800/1200"
+  }
+}

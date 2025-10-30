@@ -1,0 +1,44 @@
+2024-09-18 12:05 — src/components/ui/textarea.tsx — Corregido typo de sintaxis (.field -> ...props) para permitir la compilación.
+2024-09-18 12:20 — src/lib/data-service.ts — Añadido 'setDoc' a los imports de firestore.
+2024-09-18 12:20 — src/app/actions.ts — Comentadas importaciones de funciones no implementadas en data-service.
+2024-09-18 12:25 — src/app/dashboard/mis-transacciones/page.tsx — Corregido acceso a result.data?.purchaseId en handlePurchase.
+2024-09-18 12:25 — src/app/dashboard/vender/[investmentId]/page.tsx — Corregido acceso a result.data?.message en handleSubmitForApproval.
+2024-09-18 12:25 — src/app/invertir/[projectId]/pago/page.tsx — Corregido acceso a result.data?.checkoutUrl.
+2024-09-18 12:25 — src/app/registro/kyc/page.tsx — Corregido acceso a result.data?.processUrl.
+2024-09-18 12:25 — src/components/auth/firebase-ui-auth.tsx — Corregido acceso a result.data?.user.
+2024-09-18 12:25 — src/components/contract-display.tsx — Corregido acceso a result.data?.signingUrl y result.data?.finalRedirectUrl.
+2024-09-18 12:25 — src/components/floating-whatsapp-button.tsx — Corregido acceso a result.data?.message.
+2024-09-18 12:25 — src/components/register-interest-form.tsx — Corregido acceso a result.data?.message.
+2024-09-18 12:30 — src/admin/proyectos/[projectId]/page.tsx — Añadido guard !user para el botón de submit.
+2024-09-18 12:30 — src/app/dashboard/comprar/[purchaseId]/page.tsx — Añadido guard !user para la lógica del componente.
+2024-09-18 12:30 — src/app/dashboard/comprar/[purchaseId]/pago/page.tsx — Añadido guard !user para el botón de pago.
+2024-09-18 12:30 — src/app/dashboard/mis-transacciones/page.tsx — Añadido guard !user para la lógica del componente y el botón de compra.
+2024-09-18 12:30 — src/app/dashboard/page.tsx — Añadido guard !user para el fetching de datos.
+2024-09-18 12:30 — src/app/dashboard/vender/[investmentId]/page.tsx — Añadido guard !user para el renderizado del componente.
+2024-09-18 12:30 — src/app/invertir/[projectId]/pago/page.tsx — Añadido guard !user para el botón de pago.
+2024-09-18 12:30 — src/app/registro/kyc/page.tsx — Añadido guard !user para el botón de verificación.
+2024-09-18 12:40 — src/app/page.tsx — Corregido uso de children a prop description en HowItWorksStep.
+2024-09-18 12:40 — src/app/actions.ts — Añadido casteo a UserRole en handleNewUser.
+2024-09-18 12:40 — src/components/auth/firebase-ui-auth.tsx — Eliminado accountChooserEnabled de la configuración.
+2024-09-18 12:40 — src/lib/types.ts — Corregido tipo del campo answer en ProjectFaqSchema.
+2024-09-18 12:45 — src/app/invertir/[projectId]/firmar/page.tsx — Corregido uso de params.slug a params.projectId para coincidir con la estructura de carpetas.
+2024-09-18 12:45 — src/app/invertir/[projectId]/pago/page.tsx — Corregido uso de params.slug a params.projectId y se obtiene slug desde el intento de inversión.
+2024-09-18 12:45 — src/app/nosotros/page.tsx — Ajustado tamaño de íconos en ValueCard para consistencia.
+2024-09-18 12:45 — src/app/proyectos/[projectId]/page.tsx — Renombrado de [slug] a [projectId] para claridad y corregido params.slug a params.projectId.
+2024-09-18 12:45 — src/components/admin/ImageUploader.tsx — Añadido result.data para el acceso a url.
+2024-09-18 12:45 — src/components/contract-display.tsx — Añadido projectSlug que faltaba en la llamada a createDocusignEnvelope.
+2024-09-18 12:45 — src/components/investment-summary.tsx — Añadido projectSlug en la llamada a startInvestmentProcess y en la redirección.
+2024-09-18 12:45 — src/lib/data-service.ts — Implementada la inicialización de Firebase Admin SDK para corregir errores de ejecución en el servidor.
+2024-09-18 12:50 — src/lib/types.ts — Corregido import duplicado de uuid.
+2024-09-18 12:55 — src/lib/types.ts — Añadido projectSlug al tipo Investment.
+2024-09-18 12:55 — src/components/sections/hero.tsx — Cambiado prop projectId por projectSlug.
+2024-09-18 12:55 — src/app/proyectos/[slug]/page.tsx — Ajustada llamada a Hero para pasar projectSlug.
+2024-09-18 12:55 — src/app/invertir/[projectId]/pago/page.tsx — Corregida lógica de construcción de URL de éxito de Stripe.
+2024-09-18 13:00 — src/admin/proyectos/[projectId]/page.tsx — Añadido guard !user para la función onSubmit.
+2024-09-18 13:00 — src/app/dashboard/comprar/[purchaseId]/page.tsx — Añadido guard !user para la lógica del componente.
+2024-09-18 13:00 — src/app/dashboard/comprar/[purchaseId]/pago/page.tsx — Añadido guard !user para el botón de pago.
+2024-09-18 13:00 — src/app/dashboard/mis-transacciones/page.tsx — Añadido guard !user para la lógica del componente y el botón de compra.
+2024-09-18 13:00 — src/app/dashboard/vender/[investmentId]/page.tsx — Añadido guard !user al inicio del componente.
+2024-09-18 13:00 — src/app/invertir/[projectId]/pago/page.tsx — Añadido guard !user en el manejador de pago.
+2024-09-18 13:10 — src/components/auth/firebase-ui-auth.tsx — Movida la responsabilidad de crear el usuario al AuthProvider para eliminar race conditions.
+2024-09-18 13:10 — src/context/auth-provider.tsx — Centralizada la lógica de creación de perfil de usuario para robustecer el flujo de registro.
